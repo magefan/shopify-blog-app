@@ -204,12 +204,22 @@ https://magefan.com/contact
 ## License
 The code is licensed under [EULA](https://magefan.com/end-user-license-agreement).
 
+## [Shopify Apps](https://magefan.com/shopify/apps) by Magefan
+
+* [Shopify Login As Customer](https://apps.shopify.com/login-as-customer)
+* [Shopify Size Chart](https://magefan.com/shopify/apps/size-chart)
+* [Shopify Persistent Cart](https://apps.shopify.com/magefan-persistent-cart)
+* [Shopify Google Indexer](https://magefan.com/shopify/apps/google-indexing)
+* [Shopify Product Feeds](https://magefan.com/shopify/apps/product-feed)
+* [Shopify Server GTM](https://magefan.com/shopify/apps/gtm-and-ga4)
+
 ## [Magento Extensions](https://magefan.com/magento-2-extensions) by Magefan
 
 ### Magento 2 SEO Extensions
 
 * [Magento 2 SEO Extension](https://magefan.com/magento-2-seo-extension)
 * [Magento 2 Rich Snippets](https://magefan.com/magento-2-rich-snippets)
+* [Magento 2 LLMs TXT Generator](https://magefan.com/magento-2-llms-txt-generator)
 * [Magento 2 HTML Sitemap](https://magefan.com/magento-2-html-sitemap-extension)
 * [Magento 2 XML Sitemap](https://magefan.com/magento-2-xml-sitemap-extension)
 * [Magento 2 Twitter Cards](https://magefan.com/magento-2-twitter-cards-extension)
@@ -288,14 +298,6 @@ The code is licensed under [EULA](https://magefan.com/end-user-license-agreement
 * [Magento 2 Cron Schedule](https://magefan.com/magento-2-cron-schedule)
 * [Magento 2 CLI Extension](https://magefan.com/magento2-cli-extension)
 * [Magento 2 Conflict Detector](https://magefan.com/magento2-conflict-detector)
-
-### [Shopify Apps](https://magefan.com/shopify/apps) by Magefan
-
-* [Shopify Login As Customer](https://apps.shopify.com/login-as-customer)
-* [Shopify Size Chart](https://magefan.com/shopify/apps/size-chart)
-* [Shopify Google Indexer](https://magefan.com/shopify/apps/google-indexing)
-* [Shopify Product Feeds](https://magefan.com/shopify/apps/product-feed)
-* [Shopify Server GTM](https://magefan.com/shopify/apps/gtm-and-ga4)
 
 ### [Magento 2 Services](https://magefan.com/services) by Magefan
 
